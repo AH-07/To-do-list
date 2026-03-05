@@ -1,0 +1,40 @@
+body {
+  font-family: Arial;
+}
+
+.to-do-grid,
+.to-do-input-grid {
+  display: grid;
+  grid-template-columns: 200px 150px 100px;
+  column-gap: 15px;
+  row-gap: 10px;
+  align-items: center;
+}
+
+.to-do-input-grid {
+  margin-block: 10px;
+  align-items: stretch;
+}
+
+.task-input,
+.due-date-input {
+  font-size: 15px;
+  padding: 8px;
+}
+
+.add-btn {
+  background-color: green;
+  color: white;
+  font-size: 15px;
+  border: none;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background-color: darkred;
+  color: white;
+  font-size: 15px;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+}
